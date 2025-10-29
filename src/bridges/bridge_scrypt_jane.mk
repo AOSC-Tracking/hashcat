@@ -10,8 +10,6 @@ ifeq ($(UNAME),Darwin)
 ifeq ($(IS_APPLE_SILICON),0)
 SCRYPT_JANE_CFLAGS += -mavx2
 endif
-else
-SCRYPT_JANE_CFLAGS += -march=native
 endif
 endif
 endif

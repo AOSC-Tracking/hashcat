@@ -10,8 +10,6 @@ ifeq ($(UNAME),Darwin)
 ifeq ($(IS_APPLE_SILICON),0)
 ARGON2_REFERENCE_CFLAGS += -mavx2
 endif
-else
-ARGON2_REFERENCE_CFLAGS += -march=native
 endif
 endif
 endif
